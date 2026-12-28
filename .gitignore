@@ -1,0 +1,18 @@
+# KiCad
+*-backups/
+*.kicad_prl
+*.lck
+_autosave-*
+fp-info-cache
+.generated_files/
+*.bak
+*.rar
+DRC.rpt
+
+# MPLAB X
+build/
+dist/
+debug/
+**/nbproject/private/
+**/nbproject/Makefile-*
+**/nbproject/Package-*

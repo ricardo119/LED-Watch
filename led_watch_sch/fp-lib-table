@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "ALS-PT19") (type "KiCad") (uri "${KIPRJMOD}/lib/ALS-PT19.pretty") (options "") (descr ""))
+)
