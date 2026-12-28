@@ -2,7 +2,7 @@
 
 manifest_file_version: 1.0.0
 project: led_watch_code
-creation_date: 2026-12-28T18:28:42.631Z[Europe/London]
+creation_date: 2026-12-28T19:07:05.871Z[Europe/London]
 operating_system: Windows 10
 mcc_mode: IDE
 mcc_mode_version: v6.20
@@ -20,7 +20,11 @@ modules:
 - {name: '@mchp-mcc/avr-8bit', type: MELODY, version: 4.15.0}
 - {name: '@mchp-mcc/avr8-configuration-bits-v2', type: MELODY, version: 3.1.7}
 - {name: '@mchp-mcc/avr8-pin-manager', type: MELODY, version: 4.6.2}
+- {name: '@mchp-mcc/i2c-host-driver', type: MELODY, version: 1.0.5}
 - {name: '@mchp-mcc/main-manager', type: MELODY, version: 3.1.2}
 - {name: '@mchp-mcc/pin-content-processor', type: MELODY, version: 3.8.0}
+- {name: '@mchp-mcc/scf-avr8-adc-v1', type: MELODY, version: 5.0.0}
 - {name: '@mchp-mcc/scf-avr8-clkctrl-v2', type: MELODY, version: 3.2.16}
 - {name: '@mchp-mcc/scf-avr8-interrupt-v1', type: MELODY, version: 5.0.12}
+- {name: '@mchp-mcc/scf-avr8-twi-v2', type: MELODY, version: 7.1.6}
+- {name: '@mchp-mcc/scf-avr8-vref-v2', type: MELODY, version: 3.0.2}
