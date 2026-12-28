@@ -3351,6 +3351,12 @@
 		(uuid "e9fb5db7-cb3e-414d-ab15-5dec6dffd066")
 	)
 	(junction
+		(at 57.15 31.75)
+		(diameter 0)
+		(color 194 194 194 1)
+		(uuid "e9ff6153-aabb-484a-be82-430baee48f3c")
+	)
+	(junction
 		(at 40.64 69.85)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3515,6 +3521,17 @@
 			(type default)
 		)
 		(uuid "0b4c89ee-a172-4cab-ab82-b0401da4f4b9")
+	)
+	(wire
+		(pts
+			(xy 58.42 33.02) (xy 59.69 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 194 194 1)
+		)
+		(uuid "0b9973d8-7c1f-4718-9070-8ed57a009f7a")
 	)
 	(wire
 		(pts
@@ -3901,6 +3918,17 @@
 	)
 	(wire
 		(pts
+			(xy 58.42 31.75) (xy 57.15 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 194 194 1)
+		)
+		(uuid "38fc56f5-7f3c-48ed-b07c-9f973e1b3d20")
+	)
+	(wire
+		(pts
 			(xy 196.85 27.94) (xy 199.39 27.94)
 		)
 		(stroke
@@ -4215,6 +4243,17 @@
 	)
 	(wire
 		(pts
+			(xy 57.15 24.13) (xy 49.53 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "5d868526-c839-4047-88a8-eb8b26b99b2f")
+	)
+	(wire
+		(pts
 			(xy 111.76 134.62) (xy 111.76 162.56)
 		)
 		(stroke
@@ -4312,6 +4351,17 @@
 			(type default)
 		)
 		(uuid "69165525-bfd2-4195-bd27-b1642b3a09bf")
+	)
+	(wire
+		(pts
+			(xy 49.53 26.67) (xy 54.61 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 194 194 1)
+		)
+		(uuid "6991436c-13f5-4206-8667-ce19902e14af")
 	)
 	(wire
 		(pts
@@ -4559,6 +4609,17 @@
 			(type default)
 		)
 		(uuid "7b6998cf-00fe-4f40-a794-48ca5db4ce2f")
+	)
+	(wire
+		(pts
+			(xy 54.61 26.67) (xy 54.61 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 194 194 1)
+		)
+		(uuid "7d3bc1c1-abca-4af4-a926-f23299ad0d29")
 	)
 	(wire
 		(pts
@@ -5380,6 +5441,17 @@
 	)
 	(wire
 		(pts
+			(xy 58.42 33.02) (xy 58.42 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 194 194 1)
+		)
+		(uuid "cedc80ed-ec25-43fe-aea2-89493a14b635")
+	)
+	(wire
+		(pts
 			(xy 111.76 121.92) (xy 111.76 134.62)
 		)
 		(stroke
@@ -5668,6 +5740,17 @@
 			(type default)
 		)
 		(uuid "ec384604-cba1-444e-8100-4d31c8458a3e")
+	)
+	(wire
+		(pts
+			(xy 54.61 31.75) (xy 57.15 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 194 194 194 1)
+		)
+		(uuid "ecb9f17a-f9e1-465e-9667-c0b5d791b7e6")
 	)
 	(wire
 		(pts
@@ -6000,7 +6083,7 @@
 		(uuid "146075ad-4cf3-417b-b218-45833d5a32e8")
 	)
 	(label "3V"
-		(at 49.53 24.13 0)
+		(at 57.15 24.13 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6049,7 +6132,7 @@
 		)
 		(uuid "3335c605-6b98-475e-8ca8-2b9d4a7e1e21")
 	)
-	(label "TVDD"
+	(label "UDI"
 		(at 204.47 83.82 0)
 		(effects
 			(font
@@ -6229,8 +6312,8 @@
 		)
 		(uuid "8675512b-50a5-4e48-a8e6-ba488666e399")
 	)
-	(label "TVDD"
-		(at 49.53 26.67 0)
+	(label "UDI"
+		(at 59.69 33.02 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15917,6 +16000,88 @@
 			(project "led_watch"
 				(path "/2f960e21-4f70-49bc-8b91-2f5dcd7d1c61"
 					(reference "D64")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 57.15 27.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ecc1ced3-0c46-4668-8cb8-e36b5dd3166a")
+		(property "Reference" "R16"
+			(at 59.69 26.6699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1k"
+			(at 59.69 29.2099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 55.372 27.94 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 57.15 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 57.15 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "170a3f37-defe-4134-a85f-2f2f686e8144")
+		)
+		(pin "1"
+			(uuid "af50e5b0-31a3-4675-a22b-e31dcce9d835")
+		)
+		(instances
+			(project "led_watch"
+				(path "/2f960e21-4f70-49bc-8b91-2f5dcd7d1c61"
+					(reference "R16")
 					(unit 1)
 				)
 			)
