@@ -51,6 +51,7 @@ extern "C" {
 #include "../system/interrupt.h"
 #include "../system/clock.h"
 #include "../adc/adc0.h"
+#include "../timer/tca0.h"
 /**
  * @ingroup systemdriver
  * @brief This initializes the system module  This routine is called only once during system initialization, before calling any other API.

@@ -38,6 +38,10 @@
           <itemPath>mcc_generated_files/system/interrupt.h</itemPath>
           <itemPath>mcc_generated_files/system/clock.h</itemPath>
         </logicalFolder>
+        <logicalFolder name="timer" displayName="timer" projectFiles="true">
+          <itemPath>mcc_generated_files/timer/tca0_deprecated.h</itemPath>
+          <itemPath>mcc_generated_files/timer/tca0.h</itemPath>
+        </logicalFolder>
         <logicalFolder name="vref" displayName="vref" projectFiles="true">
           <itemPath>mcc_generated_files/vref/vref.h</itemPath>
         </logicalFolder>
@@ -77,6 +81,11 @@
             <itemPath>mcc_generated_files/system/src/protected_io.S</itemPath>
             <itemPath>mcc_generated_files/system/src/pins.c</itemPath>
             <itemPath>mcc_generated_files/system/src/system.c</itemPath>
+          </logicalFolder>
+        </logicalFolder>
+        <logicalFolder name="timer" displayName="timer" projectFiles="true">
+          <logicalFolder name="src" displayName="src" projectFiles="true">
+            <itemPath>mcc_generated_files/timer/src/tca0.c</itemPath>
           </logicalFolder>
         </logicalFolder>
         <logicalFolder name="vref" displayName="vref" projectFiles="true">
