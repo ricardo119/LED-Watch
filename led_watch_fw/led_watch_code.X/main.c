@@ -32,12 +32,15 @@ int main(void)
     
     uint8_t m = 0;
 
-   while (1) {
     uint8_t leds[3] = { HOUR_LED(3), MINUTE_LED(30), MINUTE_LED(m) };
-    display_set(leds, 2);
-    _delay_ms(500);
+    display_set(leds, 3);
 
-    m++;
-    if (m >= 60) m = 0;
+   while (1) {
+        display_brightness(5);
+        _delay_ms(1000);
+        display_brightness(25);
+        _delay_ms(1000);
+        display_brightness(100);
+        _delay_ms(1000);
     }
 }
