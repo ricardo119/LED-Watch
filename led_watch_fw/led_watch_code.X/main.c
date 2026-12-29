@@ -30,15 +30,16 @@ int main(void)
     SYSTEM_Initialize();                                // Sets up clock, PINs, ADC0, I2C, VREF and interrupts
     display_init();                               
 
-    for (uint8_t n = 1; n <= 72; n++) {
+    /*for (uint8_t n = 1; n <= 72; n++) {
         led_on(n);
        dbg_led = n;
         _delay_ms(20);
-    }
+    }*/
 
     while (1) {
+        
+        //led_on(70);
         /*
-        led_on(69);
         _delay_ms(10);
         led_on(7);
         _delay_ms(10);
