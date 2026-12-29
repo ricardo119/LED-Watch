@@ -21,12 +21,14 @@
 #include "mcc_generated_files/system/system.h"          // Includes all the MCC generated drivers and files necessary for the run of the MCU
 #include <util/delay.h>                                 // _delay_ms(); keep after system.h, which defines F_CPU
 #include "led.h"
+#include "display.h"
 
 volatile uint8_t dbg_led;
 int main(void)
 {
 
     SYSTEM_Initialize();                                // Sets up clock, PINs, ADC0, I2C, VREF and interrupts
+    display_init();                               
 
     for (uint8_t n = 1; n <= 72; n++) {
         led_on(n);
@@ -35,10 +37,11 @@ int main(void)
     }
 
     while (1) {
+        /*
         led_on(69);
         _delay_ms(10);
         led_on(7);
         _delay_ms(10);
-
+        */
     }
 }
